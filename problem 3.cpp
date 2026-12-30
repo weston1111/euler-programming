@@ -35,4 +35,5 @@ long long sol()
 int main()
 {
     std::cout << sol();
+    return 0;
 }
